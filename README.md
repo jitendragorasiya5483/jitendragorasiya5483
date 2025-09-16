@@ -1,16 +1,16 @@
-## Hi there 👋
+# Hi, I'm Jitendra Kumar Gorasiya 👋  
 
-<!--
-**jitendragorasiya5483/jitendragorasiya5483** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🚀 Aspiring Java Developer | Backend Enthusiast | Problem Solver  
 
-Here are some ideas to get you started:
+## 🛠 Skills
+- Java | Spring Boot | JSP & Servlets  
+- MySQL  
+- HTML | CSS | JavaScript  
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 📂 Projects
+- [Student Result Management System](https://github.com/yourusername/project)
+- [E-commerce Backend API](https://github.com/yourusername/project)
+
+## 📫 Connect with Me
+- LinkedIn: [Jitendra Kumar Gorasiya](linkedin.com/in/jitendra-kumar-gorasiya)
+- Email: jitendragorasiya5483.@gmail.com
